@@ -1,0 +1,63 @@
+.navbar{
+    background-color: purple;
+    padding: 0 !important;
+
+}
+.navbar-brand img{
+    height: 50px;
+    padding-left: 20px;
+    
+}
+.navbar-nav li{
+    padding: 0,2px;
+}
+
+
+
+.nav-link{
+    color: white !important;
+    text-align: right;
+    justify-content: right;
+}
+
+#DDD{
+    list-style: none;
+    display: flex;
+    padding-right: 50px;
+    background-color:rgb(213, 55, 213) ;
+    height: 45PX;
+    margin: 0;
+}
+#DDD li{
+    padding: 0 20px;
+    margin-top: 8px;  
+}
+#DDD li a{
+    color: white;
+    text-align: left;
+
+}
+
+#NNN{
+    background-color: rgb(188, 29, 188);
+    height: 500PX;
+    margin: 0;;
+}
+#AAA{
+    margin-top: 110px;
+    padding-left: 90px;
+    color: aliceblue;
+}
+#SSS{
+    padding-left: 90PX;
+
+}
+#EEE{
+    height: 80%;
+    width: 75%;
+    margin-top: 110PX;
+}
+#LLL{
+    position: sticky;
+    
+}
